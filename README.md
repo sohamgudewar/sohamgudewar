@@ -7,7 +7,9 @@ AI and backend developer building prototype applications with Python, FastAPI, L
 - [AgentOS](https://github.com/sohamgudewar/AgentOS) — an AI-agent platform prototype with a FastAPI backend and Next.js interface
 - [LeadForge AI](https://github.com/sohamgudewar/LeadForge-AI) — a tested outreach-generation prototype with LangGraph, Gemini, retrieval, and a React interface
 - [PeakCollect AI](https://github.com/sohamgudewar/peakcollect-ai) — a synthetic-data accounts-receivable assistant with deterministic validation and evaluation
+- [PreCheck](https://github.com/sohamgudewar/PreCheck) — a deterministic civic-tech prototype with synthetic scenarios, documented trust boundaries, API tests, and browser tests
 - [Work Intake Agent](https://github.com/sohamgudewar/work-intake-agent) — a single-user workflow prototype with explicit approval and persistence boundaries
+- [AI-DocParser / KrishiNetra MVP](https://github.com/sohamgudewar/AI-DocParser) — an agriculture hackathon prototype with pre-computed NDVI data, optional Gemini extraction, automated tests, and explicit prototype limitations
 
 Each project README describes what is implemented, how it was tested, and its current limitations. Repository prototypes should not be interpreted as production deployments unless the relevant README provides current deployment evidence.
 
