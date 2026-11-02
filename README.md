@@ -5,6 +5,7 @@
 I build **production-grade, auditable AI applications** with explicit guardrails, grounded outputs,
 human review, and verifiable evaluation.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-neon-beta-51.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-gudewar-9861561ab)
 [![Email](https://img.shields.io/badge/Email-Let's_talk-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohamgudewar10@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sohamgudewar?tab=repositories)
@@ -78,6 +79,7 @@ I build systems whose behavior can be inspected, tested, and audited. Model outp
 I'm actively interviewing for **Junior AI Engineer**, **Applied GenAI Developer**, and **AI Backend Engineer** roles.
 
 - **Email:** [sohamgudewar10@gmail.com](mailto:sohamgudewar10@gmail.com)
+- **Portfolio:** [portfolio-neon-beta-51.vercel.app](https://portfolio-neon-beta-51.vercel.app/)
 - **LinkedIn:** [soham-gudewar-9861561ab](https://www.linkedin.com/in/soham-gudewar-9861561ab)
 - **ORCID:** [0009-0005-8703-0943](https://orcid.org/0009-0005-8703-0943)
 
