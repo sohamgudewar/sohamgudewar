@@ -27,7 +27,7 @@ I'm an **AI & Backend Engineer** based in Pune, India, graduating in AI & Data S
 | :--- | :--- | :--- |
 | **[AgentOS](https://github.com/sohamgudewar/AgentOS)** | Enterprise AI Agent platform with pgvector RAG, Model Context Protocol (MCP) tools, deterministic guardrails, HITL approvals, Redis caching, and real-time Next.js streaming | Async SQLAlchemy, Alembic migrations, 33 automated tests, Mermaid architecture · **[GitHub](https://github.com/sohamgudewar/AgentOS)** |
 | **[LeadForge AI](https://github.com/sohamgudewar/LeadForge-AI)** | Multi-agent sales SDR platform with LangGraph review/revision state machine, Tavily web search grounding, ChromaDB RAG, and automated evaluation | Deterministic tests, 10-company evaluation dataset, Docker, Railway + Vercel · **[Live Demo](https://leadforgeai0i0.vercel.app/)** |
-| **[PeakCollect AI](https://github.com/sohamgudewar/peakcollect-ai)** | Accounts-receivable AI assistant featuring deterministic financial policy controls and immutable invoice boundaries | 22-case automated evaluation suite, auditable traces, policy rules · **[Live Demo](https://peakcollect-ai.vercel.app/)** |
+| **[PeakCollect AI](https://peakcollect-ai.vercel.app/)** | Accounts-receivable AI assistant featuring deterministic financial policy controls and immutable invoice boundaries | 22-case automated evaluation suite, auditable traces, policy rules · **[Live Demo](https://peakcollect-ai.vercel.app/)** · code available on request |
 | **[Hospital Management API](https://github.com/sohamgudewar/hospital-management-api)** | Healthcare REST API with role-based JWT/OAuth2 authentication, PostgreSQL persistence, and an ML pipeline for insurance premium predictions | Scikit-learn inference pipeline, Dockerized FastAPI service, Streamlit UI · **[GitHub](https://github.com/sohamgudewar/hospital-management-api)** |
 | **[Healthcare Django Backend](https://github.com/sohamgudewar/healthcare-django-backend)** | Healthcare REST API with role-based access for admins, doctors, staff, and patients | Django REST Framework, SimpleJWT, PostgreSQL, Docker Compose, seeded demo data, Postman collection · **[GitHub](https://github.com/sohamgudewar/healthcare-django-backend)** |
 
@@ -39,7 +39,7 @@ I'm an **AI & Backend Engineer** based in Pune, India, graduating in AI & Data S
 | Project | Focus |
 | :--- | :--- |
 | **[Portfolio](https://github.com/sohamgudewar/portfolio)** | Personal portfolio website built with Next.js 16, TypeScript, Tailwind CSS, Framer Motion, and an AI chat buddy |
-| **[Work Intake Agent](https://github.com/sohamgudewar/work-intake-agent)** | Single-user work-intake prototype on Cloudflare Workers edge runtime with bounded tools and approval gates · **[Live Demo](https://work-intake-agent.sohamgudewar10.workers.dev/)** |
+| **[Work Intake Agent](https://work-intake-agent.sohamgudewar10.workers.dev/)** | Single-user work-intake prototype on Cloudflare Workers edge runtime with bounded tools and approval gates · **[Live Demo](https://work-intake-agent.sohamgudewar10.workers.dev/)** |
 | **[PreCheck](https://github.com/sohamgudewar/PreCheck)** | Civic-tech application pre-check prototype with deterministic validation rules and synthetic data benchmarks |
 | **[AI-DocParser](https://github.com/sohamgudewar/AI-DocParser)** | Agriculture hackathon MVP using pre-computed NDVI overlays and optional Gemini document extraction |
 
